@@ -1,10 +1,10 @@
 # Fdb version 4
-["xdvipdfmx"] 1794182890.31566 "adams_david_2026.xdv" "adams_david_2026.pdf" "adams_david_2026" 1794182890.65601 0
-  "adams_david_2026.xdv" 1794182890.25346 282576 3a85ccceedd11a7322fe769b16a4a746 "xelatex"
+["xdvipdfmx"] 1795582036.02834 "adams_david_2026.xdv" "adams_david_2026.pdf" "adams_david_2026" 1795582036.2576 0
+  "adams_david_2026.xdv" 1795582035.96341 283812 0232de49d6ddb184686188b1fb317924 "xelatex"
   (generated)
   "adams_david_2026.pdf"
   (rewritten before read)
-["xelatex"] 1794182888.58723 "adams_david_2026.tex" "adams_david_2026.xdv" "adams_david_2026" 1794182890.65245 0
+["xelatex"] 1795582034.46486 "adams_david_2026.tex" "adams_david_2026.xdv" "adams_david_2026" 1795582036.25635 0
   "/opt/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1773812465 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/opt/texlive/2026/texmf-dist/fonts/tfm/adobe/zapfding/pzdr.tfm" 1773812465 1528 f853c4d1b4e0550255e02831fdc8496f ""
   "/opt/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1773812465 1004 54797486969f23fa377b128694d548df ""
@@ -118,8 +118,8 @@
   "/opt/texlive/2026/texmf-dist/web2c/texmf.cnf" 1773812465 43630 e9fa012910491fe5ae08a72c3c2997a7 ""
   "/opt/texlive/2026/texmf-var/web2c/xetex/xelatex.fmt" 1773812465 5949921 a671d674a73a43e6a25773a43a6a108f ""
   "/opt/texlive/2026/texmf.cnf" 1773812465 585 d90dcc7e4cbb41f80da762fdc25fd0ea ""
-  "adams_david_2026.aux" 1794182890.25246 357 75543c700df45623d174e41906afa688 "xelatex"
-  "adams_david_2026.tex" 1794182886.6518 33317 189c7efe3a0638cc9a04d70d885f76f0 ""
+  "adams_david_2026.aux" 1795582035.96241 357 75543c700df45623d174e41906afa688 "xelatex"
+  "adams_david_2026.tex" 1795582034.36311 33445 a8c5cc10083a61c0e2a4732e848728af ""
   (generated)
   "adams_david_2026.aux"
   "adams_david_2026.log"
